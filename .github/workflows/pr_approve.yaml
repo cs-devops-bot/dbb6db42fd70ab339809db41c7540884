@@ -1,4 +1,4 @@
-name: "Test"
+name: "PR Approval"
 
 on:
   workflow_run:
